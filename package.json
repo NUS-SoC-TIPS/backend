@@ -43,7 +43,7 @@
     "@nestjs/platform-express": "^10.3.8",
     "@nestjs/platform-socket.io": "^10.3.8",
     "@nestjs/websockets": "^10.3.8",
-    "@prisma/client": "5.14.0",
+    "@prisma/client": "5.22.0",
     "agora-access-token": "^2.0.4",
     "atob": "^2.1.2",
     "axios": "^1.7.2",
@@ -72,7 +72,7 @@
     "@commitlint/cli": "^19.3.0",
     "@commitlint/config-conventional": "^19.2.2",
     "@commitlint/cz-commitlint": "^19.2.0",
-    "@eslint/js": "^9.4.0",
+    "@eslint/js": "~9.9.1",
     "@nestjs/cli": "^10.3.2",
     "@nestjs/schematics": "^10.1.1",
     "@nestjs/testing": "^10.3.8",
@@ -83,14 +83,14 @@
     "@types/express": "^4.17.21",
     "@types/jest": "^29.5.12",
     "@types/jsonwebtoken": "^9.0.6",
-    "@types/node": "^20.13.0",
+    "@types/node": "^24.0.0",
     "@types/passport-jwt": "^4.0.1",
     "@types/supertest": "^6.0.2",
     "@typescript-eslint/parser": "^7.11.0",
     "@yarnpkg/pnpify": "^4.1.0",
     "commitizen": "^4.3.0",
     "dotenv-cli": "^7.4.2",
-    "eslint": "^9.4.0",
+    "eslint": "~9.9.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-eslint-comments": "^3.2.0",
     "eslint-plugin-import": "^2.29.1",
@@ -102,20 +102,21 @@
     "husky": "^9.0.11",
     "jest": "^29.7.0",
     "jest-mock": "^29.7.0",
+    "jest-util": "^29.7.0",
     "lint-staged": "^15.2.5",
     "markdownlint-cli": "^0.41.0",
     "mime-lite": "^1.0.3",
     "pactum": "^3.7.0",
     "prettier": "^3.3.0",
     "prettier-plugin-prisma": "^5.0.0",
-    "prisma": "5.14.0",
+    "prisma": "5.22.0",
     "source-map-support": "^0.5.21",
     "supertest": "^7.0.0",
     "ts-jest": "^29.1.4",
     "ts-loader": "^9.5.1",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "typescript": "^5.4.5",
+    "typescript": "~5.4.5",
     "typescript-eslint": "^7.11.0"
   },
   "jest": {
@@ -151,6 +152,9 @@
     "**/*.md": [
       "markdownlint --fix"
     ]
+  },
+  "resolutions": {
+    "lib0": "0.2.111"
   },
   "packageManager": "yarn@4.2.2"
 }
