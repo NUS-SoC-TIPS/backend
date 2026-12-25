@@ -254,8 +254,7 @@ export class Judge0Service {
 
     languages.forEach((language) => {
       const prefix = PRISMA_LANGUAGE_TO_JUDGE0_NAME_PREFIX[language] as
-        | string
-        | undefined;
+        string | undefined;
       if (prefix == null) {
         return;
       }
