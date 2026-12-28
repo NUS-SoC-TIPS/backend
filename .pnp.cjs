@@ -7632,7 +7632,7 @@ const RAW_RUNTIME_STATE =
           ["external-editor", "npm:3.1.0"],\
           ["chardet", "npm:0.7.0"],\
           ["iconv-lite", "npm:0.4.24"],\
-          ["tmp", "npm:0.2.6"]\
+          ["tmp", "npm:0.2.7"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -13847,10 +13847,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["tmp", [\
-      ["npm:0.2.6", {\
-        "packageLocation": "./.yarn/cache/tmp-npm-0.2.6-f58ee77823-4ba072821d.zip/node_modules/tmp/",\
+      ["npm:0.2.7", {\
+        "packageLocation": "./.yarn/cache/tmp-npm-0.2.7-a6fd3441a0-0a3bc90beb.zip/node_modules/tmp/",\
         "packageDependencies": [\
-          ["tmp", "npm:0.2.6"]\
+          ["tmp", "npm:0.2.7"]\
         ],\
         "linkType": "HARD"\
       }]\

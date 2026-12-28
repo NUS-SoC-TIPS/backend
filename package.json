@@ -161,7 +161,7 @@
     "lodash@npm:4.17.21": "npm:4.18.0",
     "markdown-it@npm:14.1.0": "npm:14.3.3",
     "smol-toml@npm:~1.2.0": "npm:1.9.0",
-    "tmp@npm:^0.0.33": "npm:0.2.6",
+    "tmp@npm:^0.0.33": "npm:0.2.7",
     "webpack@npm:5.97.1": "npm:5.104.1",
     "picomatch@npm:4.0.1": "npm:4.0.4",
     "glob@npm:10.4.5": "npm:10.5.0",
