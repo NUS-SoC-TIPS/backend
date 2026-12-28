@@ -14,7 +14,7 @@ export class JwtRestStrategy extends PassportStrategy(Strategy, 'jwt-rest') {
   ) {
     super({
       jwtFromRequest: ExtractJwt.fromAuthHeaderAsBearerToken(),
-      secretOrKey: config.get<string>('JWT_SECRET'),
+      secretOrKey: config.getOrThrow<string>('JWT_SECRET'),
     });
   }
 
