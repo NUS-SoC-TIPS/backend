@@ -4246,7 +4246,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:428f325a939c2653ad822eb3d75efb02ac311523dd0d4f9645afc39ea00bd86eceac35a9d59c9b6977d76b670a4ef0ae057ea572338a44729aa592711a8c05a3#npm:4.4.3"],\
           ["globby", "npm:11.1.0"],\
           ["is-glob", "npm:4.0.3"],\
-          ["minimatch", "npm:11.0.8"],\
+          ["minimatch", "npm:11.0.10"],\
           ["semver", "npm:7.8.6"],\
           ["ts-api-utils", "virtual:c2c98af805f98a89ae1d0288fbcdf5ddbc631d984a9a9cd10b145d6392574d61d2f8bbf4f278043af7859865686ef4fc4194b386d32b2c25255108e9f6780d9c#npm:1.4.3"],\
           ["typescript", null]\
@@ -4267,7 +4267,7 @@ const RAW_RUNTIME_STATE =
           ["debug", "virtual:428f325a939c2653ad822eb3d75efb02ac311523dd0d4f9645afc39ea00bd86eceac35a9d59c9b6977d76b670a4ef0ae057ea572338a44729aa592711a8c05a3#npm:4.4.3"],\
           ["globby", "npm:11.1.0"],\
           ["is-glob", "npm:4.0.3"],\
-          ["minimatch", "npm:11.0.8"],\
+          ["minimatch", "npm:11.0.10"],\
           ["semver", "npm:7.8.6"],\
           ["ts-api-utils", "virtual:d0b745c113d441ae50c85852de52e899b21270d0416817a0e8a31a4b64e7d934a1910bee2a91bf3501fadd8012db300ef2b440fd089491fcad7257dabbc7289e#npm:1.4.3"],\
           ["typescript", "patch:typescript@npm%3A5.4.5#optional!builtin<compat/typescript>::version=5.4.5&hash=5adc0c"]\
@@ -7501,7 +7501,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-import-resolver-node", "npm:0.3.10"],\
           ["get-tsconfig", "npm:4.14.8"],\
           ["is-glob", "npm:4.0.3"],\
-          ["minimatch", "npm:11.0.8"],\
+          ["minimatch", "npm:11.0.10"],\
           ["semver", "npm:7.8.6"],\
           ["stable-hash", "npm:0.0.4"],\
           ["tslib", "npm:2.9.1"]\
@@ -8183,7 +8183,7 @@ const RAW_RUNTIME_STATE =
           ["farmhash-modern", "npm:1.1.0"],\
           ["jsonwebtoken", "npm:9.0.3"],\
           ["jwks-rsa", "npm:3.2.2"],\
-          ["node-forge", "npm:1.4.5"],\
+          ["node-forge", "npm:1.5.0"],\
           ["uuid", "npm:10.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -8642,7 +8642,7 @@ const RAW_RUNTIME_STATE =
           ["glob", "npm:10.5.0"],\
           ["foreground-child", "npm:3.3.1"],\
           ["jackspeak", "npm:3.4.3"],\
-          ["minimatch", "npm:11.0.8"],\
+          ["minimatch", "npm:11.0.10"],\
           ["minipass", "npm:7.1.3"],\
           ["package-json-from-dist", "npm:1.0.1"],\
           ["path-scurry", "npm:1.11.1"]\
@@ -8653,7 +8653,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/glob-npm-13.0.6-864eb0cece-201ad69e5f.zip/node_modules/glob/",\
         "packageDependencies": [\
           ["glob", "npm:13.0.6"],\
-          ["minimatch", "npm:11.0.8"],\
+          ["minimatch", "npm:11.0.10"],\
           ["minipass", "npm:7.1.3"],\
           ["path-scurry", "npm:2.0.2"]\
         ],\
@@ -11174,7 +11174,7 @@ const RAW_RUNTIME_STATE =
           ["jsonc-parser", "npm:3.2.1"],\
           ["jsonpointer", "npm:5.0.1"],\
           ["markdownlint", "npm:0.34.0"],\
-          ["minimatch", "npm:11.0.8"],\
+          ["minimatch", "npm:11.0.10"],\
           ["run-con", "npm:1.3.3"],\
           ["smol-toml", "npm:1.9.0"]\
         ],\
@@ -11410,20 +11410,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["minimatch", [\
+      ["npm:11.0.10", {\
+        "packageLocation": "./.yarn/cache/minimatch-npm-11.0.10-0c4cfb243c-1729832b0d.zip/node_modules/minimatch/",\
+        "packageDependencies": [\
+          ["minimatch", "npm:11.0.10"],\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.13"],\
+          ["brace-expansion", "npm:5.1.6"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
       ["npm:11.0.23", {\
         "packageLocation": "./.yarn/cache/minimatch-npm-11.0.23-8d85c30ee4-d739eac0c7.zip/node_modules/minimatch/",\
         "packageDependencies": [\
           ["minimatch", "npm:11.0.23"],\
           ["@isaacs/nonrecursive-glob-match", "npm:1.1.11"],\
-          ["brace-expansion", "npm:5.1.6"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:11.0.8", {\
-        "packageLocation": "./.yarn/cache/minimatch-npm-11.0.8-2245e2af86-c72623c8c3.zip/node_modules/minimatch/",\
-        "packageDependencies": [\
-          ["minimatch", "npm:11.0.8"],\
-          ["@isaacs/nonrecursive-glob-match", "npm:1.1.13"],\
           ["brace-expansion", "npm:5.1.6"]\
         ],\
         "linkType": "HARD"\
@@ -11619,10 +11619,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["node-forge", [\
-      ["npm:1.4.5", {\
-        "packageLocation": "./.yarn/cache/node-forge-npm-1.4.5-342f49293c-2c81b752ea.zip/node_modules/node-forge/",\
+      ["npm:1.5.0", {\
+        "packageLocation": "./.yarn/cache/node-forge-npm-1.5.0-0fb9ec406c-449eeccb05.zip/node_modules/node-forge/",\
         "packageDependencies": [\
-          ["node-forge", "npm:1.4.5"]\
+          ["node-forge", "npm:1.5.0"]\
         ],\
         "linkType": "HARD"\
       }]\
